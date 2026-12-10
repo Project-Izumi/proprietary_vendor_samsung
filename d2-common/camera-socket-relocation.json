@@ -1,0 +1,35 @@
+{
+  "old_path": "/data/cam_socket%d",
+  "new_path": "/data/cam/sock%d",
+  "reason": "Keep camera socket creation out of the Android 11 /data root",
+  "hardware_validated": false,
+  "files": [
+    {
+      "file": "bin/mm-qcamera-daemon",
+      "upstream_sha256": "a81fbcaf6302f3ea45c78b0bfa83625362e766fc5ed25b1f4761bc94adf68a0d",
+      "izumi_sha256": "60ede753ba58d6a51742c12bd6bdc291ec9ac173df7f055bafb489f0925dddba",
+      "changed_sections": [
+        ".rodata"
+      ],
+      "code_unchanged": true
+    },
+    {
+      "file": "lib/hw/camera.vendor.msm8960.so",
+      "upstream_sha256": "786030e697464331fc8126e92546879839e7a38745ae055694e65ac141c83303",
+      "izumi_sha256": "d3687b715f06fe5939df614a2d64b3802b9dfead677e0526bf75cc194624112e",
+      "changed_sections": [
+        ".rodata"
+      ],
+      "code_unchanged": true
+    },
+    {
+      "file": "lib/liboemcamera.so",
+      "upstream_sha256": "64cf733f177fad3335d6eb2b77171d83e3e83f450ee700315b57d382061ab689",
+      "izumi_sha256": "03f2800e7accc9ccbe4c1e4e3567b1d7a7f858845c6ee6129308688b170225ab",
+      "changed_sections": [
+        ".rodata"
+      ],
+      "code_unchanged": true
+    }
+  ]
+}
