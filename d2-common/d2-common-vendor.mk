@@ -110,3 +110,14 @@ PRODUCT_COPY_FILES += \
 
 # Use the maintained Samsung client implementation with Android 11 Binder ABI.
 PRODUCT_PACKAGES += libsecril-client
+
+# MF1 uses a private, coherent radio cohort and the source-built HIDL rild.
+ifeq ($(IZUMI_USE_MF1_RADIO),true)
+PRODUCT_COPY_FILES := $(filter-out \
+    vendor/samsung/d2-common/proprietary/bin/ds_fmc_appd:% \
+    vendor/samsung/d2-common/proprietary/bin/qmiproxy:% \
+    vendor/samsung/d2-common/proprietary/bin/qmuxd:% \
+    vendor/samsung/d2-common/proprietary/bin/radish:% \
+    vendor/samsung/d2-common/proprietary/bin/rild:% \
+    vendor/samsung/d2-common/proprietary/bin/rmt_storage:%,$(PRODUCT_COPY_FILES))
+endif
