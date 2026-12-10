@@ -84,7 +84,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/d2-common/proprietary/lib/liboemcamera.so:system/lib/liboemcamera.so \
     vendor/samsung/d2-common/proprietary/lib/libreference-ril.so:system/lib/libreference-ril.so \
     vendor/samsung/d2-common/proprietary/lib/libsecnativefeature.so:system/lib/libsecnativefeature.so \
-    vendor/samsung/d2-common/proprietary/lib/libsecril-client.so:system/lib/libsecril-client.so \
     vendor/samsung/d2-common/proprietary/lib/libvdis.so:system/lib/libvdis.so \
     vendor/samsung/d2-common/proprietary/lib/libxml.so:system/lib/libxml.so \
     vendor/samsung/d2-common/proprietary/lib/libyamaha.so:system/lib/libyamaha.so \
@@ -108,3 +107,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/d2-common/proprietary/vendor/lib/libqmi_encdec.so:system/vendor/lib/libqmi_encdec.so \
     vendor/samsung/d2-common/proprietary/vendor/lib/libqmiservices.so:system/vendor/lib/libqmiservices.so \
     vendor/samsung/d2-common/proprietary/vendor/lib/libril-qcril-hook-oem.so:system/vendor/lib/libril-qcril-hook-oem.so
+
+# Use the maintained Samsung client implementation with Android 11 Binder ABI.
+PRODUCT_PACKAGES += libsecril-client
