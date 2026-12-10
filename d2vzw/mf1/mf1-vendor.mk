@@ -7,7 +7,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/d2vzw/mf1/proprietary/bin/qmiproxy:$(TARGET_COPY_OUT_VENDOR)/bin/qmiproxy \
     vendor/samsung/d2vzw/mf1/proprietary/bin/qmuxd:$(TARGET_COPY_OUT_VENDOR)/bin/qmuxd \
     vendor/samsung/d2vzw/mf1/proprietary/bin/radish:$(TARGET_COPY_OUT_VENDOR)/bin/radish \
-    vendor/samsung/d2vzw/mf1/proprietary/bin/rmt_storage:$(TARGET_COPY_OUT_VENDOR)/bin/rmt_storage \
     vendor/samsung/d2vzw/mf1/proprietary/lib/libdiag.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libdiag.so \
     vendor/samsung/d2vzw/mf1/proprietary/lib/libdsi_netctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libdsi_netctrl.so \
     vendor/samsung/d2vzw/mf1/proprietary/lib/libdsutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libdsutils.so \
@@ -23,4 +22,5 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/d2vzw/mf1/proprietary/lib/libqmi_encdec.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmi_encdec.so \
     vendor/samsung/d2vzw/mf1/proprietary/lib/libqmiservices.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmiservices.so \
     vendor/samsung/d2vzw/mf1/proprietary/lib/libril-qc-qmi-1.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libril-qc-qmi-1.so \
-    vendor/samsung/d2vzw/mf1/proprietary/lib/libril-qcril-hook-oem.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libril-qcril-hook-oem.so
+    vendor/samsung/d2vzw/mf1/proprietary/lib/libril-qcril-hook-oem.so:$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libril-qcril-hook-oem.so \
+    vendor/samsung/d2-common/proprietary/bin/rmt_storage:$(TARGET_COPY_OUT_VENDOR)/bin/rmt_storage

@@ -8,6 +8,7 @@
       "source_sha256": "abc53414eb15d831f6416abdb29f264c269d9a11ab0903a7d2390ed4b0a76c8b",
       "installed_sha256": "abc53414eb15d831f6416abdb29f264c269d9a11ab0903a7d2390ed4b0a76c8b",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/bin/ds_fmc_appd",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -15,6 +16,7 @@
       "source_sha256": "b24d86b65f85afe8fb4ca5c590f6beabd7f7f45a4659b4088b0954dc55e35b19",
       "installed_sha256": "b24d86b65f85afe8fb4ca5c590f6beabd7f7f45a4659b4088b0954dc55e35b19",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/bin/netmgrd",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -22,6 +24,7 @@
       "source_sha256": "169e3a91109c078791157036b9189f90df16133c4ed4a8aab9252482e2ac774d",
       "installed_sha256": "169e3a91109c078791157036b9189f90df16133c4ed4a8aab9252482e2ac774d",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/bin/qmiproxy",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -29,6 +32,7 @@
       "source_sha256": "2fc73e34179b6918acc8def901572a58d4ed4bead9583fe8d4af6b28c49988aa",
       "installed_sha256": "2fc73e34179b6918acc8def901572a58d4ed4bead9583fe8d4af6b28c49988aa",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/bin/qmuxd",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -36,20 +40,25 @@
       "source_sha256": "8bcffa567acf0b62820fd98deeaa7eb8377766168082c556b1b47295a0fa2d0d",
       "installed_sha256": "8bcffa567acf0b62820fd98deeaa7eb8377766168082c556b1b47295a0fa2d0d",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/bin/radish",
+      "installed": true,
       "adaptations": []
     },
     {
       "stock_path": "/system/bin/rmt_storage",
       "source_sha256": "b479943393bdf524a0c5fa7650c8226ae3812ffe8e1b5e4a6c8acdf9b09435be",
       "installed_sha256": "b479943393bdf524a0c5fa7650c8226ae3812ffe8e1b5e4a6c8acdf9b09435be",
-      "destination": "$(TARGET_COPY_OUT_VENDOR)/bin/rmt_storage",
-      "adaptations": []
+      "destination": null,
+      "installed": false,
+      "adaptations": [
+        "Not installed: use the established d2 UIO rmt_storage"
+      ]
     },
     {
       "stock_path": "/system/lib/libdiag.so",
       "source_sha256": "8395487e71b95527318f78f52881f034ac9789025ce7ab89ff4973ac49e7cacc",
       "installed_sha256": "8395487e71b95527318f78f52881f034ac9789025ce7ab89ff4973ac49e7cacc",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libdiag.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -57,6 +66,7 @@
       "source_sha256": "7ca09414755088962b48466a9e1d3a88e075ece2ab9a9ac3c5daeac159165571",
       "installed_sha256": "7ca09414755088962b48466a9e1d3a88e075ece2ab9a9ac3c5daeac159165571",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libdsi_netctrl.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -64,6 +74,7 @@
       "source_sha256": "ed2e620ea1fdfc62caaef9b8acd1549341cbae7c46439aaab21fccfcc0364570",
       "installed_sha256": "ed2e620ea1fdfc62caaef9b8acd1549341cbae7c46439aaab21fccfcc0364570",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libdsutils.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -71,6 +82,7 @@
       "source_sha256": "7951aff2a28d5bb3beb3bfc8529e579b35ee08d0624ef10f7267f58b15685c87",
       "installed_sha256": "7951aff2a28d5bb3beb3bfc8529e579b35ee08d0624ef10f7267f58b15685c87",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libidl.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -78,6 +90,7 @@
       "source_sha256": "6c7cabcf915755617cc4aa4aef4f3bfb6fc3204b0f08f1842ab0ea32882e9a40",
       "installed_sha256": "6c7cabcf915755617cc4aa4aef4f3bfb6fc3204b0f08f1842ab0ea32882e9a40",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libnetmgr.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -85,6 +98,7 @@
       "source_sha256": "5517b752a6946c3df25fb93a8482fc32024e9345a262fbbf7793c52d3daa993f",
       "installed_sha256": "5517b752a6946c3df25fb93a8482fc32024e9345a262fbbf7793c52d3daa993f",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqcci_legacy.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -92,6 +106,7 @@
       "source_sha256": "66d47851218c61743c2149ff7ba92bf97d669465dea56401b06c1ca8bd287e20",
       "installed_sha256": "66d47851218c61743c2149ff7ba92bf97d669465dea56401b06c1ca8bd287e20",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqdi.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -99,6 +114,7 @@
       "source_sha256": "14215fea97579664c37906494ff72e11cbbba94b4abb8281481a8c36c115cef2",
       "installed_sha256": "14215fea97579664c37906494ff72e11cbbba94b4abb8281481a8c36c115cef2",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqdp.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -106,6 +122,7 @@
       "source_sha256": "dfab9b4ae37526af4cd002c98af7abab8469aa80baf8321401da026229a4f9b1",
       "installed_sha256": "dfab9b4ae37526af4cd002c98af7abab8469aa80baf8321401da026229a4f9b1",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmi.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -113,6 +130,7 @@
       "source_sha256": "3ddd9de3bea7b30766399da2de61473d69791bb0c922455dc0f35d1041ebbcec",
       "installed_sha256": "3ddd9de3bea7b30766399da2de61473d69791bb0c922455dc0f35d1041ebbcec",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmi_client_qmux.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -120,6 +138,7 @@
       "source_sha256": "19a1aed518fd25a15610166c888a62de329d49ca5e4a762ff82d95b8cbf8c906",
       "installed_sha256": "19a1aed518fd25a15610166c888a62de329d49ca5e4a762ff82d95b8cbf8c906",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmi_common_so.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -127,6 +146,7 @@
       "source_sha256": "3c2db7b9e4b20a384104c5024bfff344ef933fa276d9564eff988f4ab34022d9",
       "installed_sha256": "3c2db7b9e4b20a384104c5024bfff344ef933fa276d9564eff988f4ab34022d9",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmi_csi.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -134,6 +154,7 @@
       "source_sha256": "1de4c59549abcc47ef686236e3e97bf032764e6ee783c934ca149e010f3f7e21",
       "installed_sha256": "1de4c59549abcc47ef686236e3e97bf032764e6ee783c934ca149e010f3f7e21",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmi_encdec.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -141,6 +162,7 @@
       "source_sha256": "5447e46422eb4a1459acdb753026486c9c6ff3e9805965bbe0b240cd7e39a966",
       "installed_sha256": "5447e46422eb4a1459acdb753026486c9c6ff3e9805965bbe0b240cd7e39a966",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libqmiservices.so",
+      "installed": true,
       "adaptations": []
     },
     {
@@ -148,6 +170,7 @@
       "source_sha256": "e6237880f7936f9e1f393bfec65de41d0e6245e0f54d0bc92e9fd3c5a461c9af",
       "installed_sha256": "7e98364a46c62b1888979264335590d555c9bda0812daf8c52805729a237103a",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libril-qc-qmi-1.so",
+      "installed": true,
       "adaptations": [
         "Rename 12 undefined android::Parcel imports to mf1shim::Parcel",
         "Replace DT_NEEDED libbinder.so with libmf1par.so",
@@ -159,6 +182,7 @@
       "source_sha256": "d6eab4bea138f5d337c8277f0ed385f1f58a43929b30172c847ce788f6b34c7f",
       "installed_sha256": "d6eab4bea138f5d337c8277f0ed385f1f58a43929b30172c847ce788f6b34c7f",
       "destination": "$(TARGET_COPY_OUT_VENDOR)/lib/mf1/libril-qcril-hook-oem.so",
+      "installed": true,
       "adaptations": []
     }
   ],
